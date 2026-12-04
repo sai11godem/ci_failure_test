@@ -4,4 +4,10 @@ jobs:
   fail:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "npm ERR! Cannot find module 'express'" && exit 1
+      - run: |
+          echo "Installing dependencies..."
+          echo "npm ERR! code E404"
+          echo "npm ERR! 404 Not Found - GET https://registry.npmjs.org/not-a-real-package-xyz - Not found"
+          echo "npm ERR! 404 'not-a-real-package-xyz@^1.0.0' is not in this registry."
+          echo "npm ERR! A complete log of this run can be found in: /home/runner/.npm/_logs/debug.log"
+          exit 1
