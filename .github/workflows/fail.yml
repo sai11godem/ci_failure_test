@@ -1,0 +1,7 @@
+name: fail-test
+on: workflow_dispatch
+jobs:
+  fail:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "npm ERR! Cannot find module 'express'" && exit 1
